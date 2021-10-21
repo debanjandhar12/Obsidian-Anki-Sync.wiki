@@ -1,6 +1,5 @@
 > :warning: **Warning**: For the following sections, please be informed that Obsidian Anki Sync Blocks does not refer to Obsidian Blocks - they are seperate.
 
-# Introduction
 
 Obsidian Anki Sync uses HTML (or, if you prefer to say XML) like syntax to make flashcards.
 
